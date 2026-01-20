@@ -1,0 +1,5 @@
+name: SeaBlue-authSkin-bungeeCord
+version: '1.0-SNAPSHOT'
+main: love.seablue.skin.authbedrockSkin.authSkin
+author: Hearxs
+softDepends: [ "SkinsRestorer" ]
